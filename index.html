@@ -271,74 +271,83 @@
        <!--This is a list of Dr. Amiri's recent research activities:-->
     </font>
     </p>
-    
+    Our research lies at the intersection of machine learning, optimization, information theory, and statistics, with the goal of developing efficient, reliable, and trustworthy AI systems. 
+    We pursue both theoretical foundations and algorithmic innovations, with a particular emphasis on understanding and improving the interplay between data, models, and learning processes. 
+    Our current research spans the following areas.
        
     <ul>
        <br>
-       <li style="color:black;font-size:16px;"><b>Large language models (LLMs)</b></li>
+       <li style="color:black;font-size:16px;"><b>Data-Centric Machine Learning</b></li>
        <br>
        <p>
           <font color="black">
-             <!--In the era of artificial intelligence (AI) and natural language processing, LLMs have emerged as transformative tools, revolutionizing the way we interact with and extract insights from vast troves of textual data. 
-          These LLMs, characterized by their enormous size and remarkable capabilities, have found applications across a spectrum of domains, from chatbots and virtual assistants to content generation, translation, information retrieval, and image recognition. 
-          Many of these applications rely on adapting one large-scale, pre-trained LLM to multiple downstream applications. 
-          Such adaptation is usually done via fine-tuning, which updates the parameters of the pre-trained model. 
-          Fine-tuning such massive models is highly resource intensive and require a considerably large amount of on-device memory and compute which can be significantly expensive in terms of time, energy, computing resources, and carbon footprint. 
-          Thus, the effective deployment of LLMs yet remains contingent on an imperative challenge: the resource-efficient fine-tuning of these colossal linguistic powerhouses.-->  
-
-          <!--In the era of artificial intelligence (AI) and natural language processing, large language models (LLMs) have become transformative tools, reshaping how we interact with and extract insights from vast amounts of textual data. 
-             These models, with their immense scale and capabilities, are central to a wide range of applications, from chatbots and virtual assistants to content generation, translation, and information retrieval. 
-             However, the effective deployment of LLMs presents significant challenges, particularly in terms of <b>efficiency</b>, <b>memory usage</b>, <b>reasoning</b>, and <b>data management</b>. 
-             Our research group focuses on optimizing the resource-intensive process of fine-tuning LLMs to enhance efficiency in terms of time, energy, and computational resources. 
-             We are also addressing the challenge of memory efficiency during LLM inference, ensuring these models can be deployed effectively even in resource-constrained environments. 
-             Additionally, we work on improving the reasoning capabilities of LLMs to ensure they generate complex, contextually accurate responses. 
-             We explore data valuation methods to prioritize high-quality data in LLM training and investigate how LLMs can be utilized to evaluate and enhance the quality of data.-->
-
-             In the era of artificial intelligence (AI) and natural language processing, large language models (LLMs) have become transformative tools, reshaping how we interact with and extract insights from vast amounts of textual data.
-             These models, with their immense scale and capabilities, are central to a wide range of applications, from chatbots and virtual assistants to content generation, translation, and information retrieval.
-             However, the effective deployment of LLMs presents significant challenges, particularly in terms of <b>efficiency</b>, <b>memory usage</b>, <b>alignment</b>, <b>data management</b>, and <b>reasoning</b>. 
-             Our research group focuses on optimizing the resource-intensive process of fine-tuning LLMs to enhance efficiency in terms of time, energy, and computational resources.
-             We are also addressing the challenge of memory efficiency during LLM inference, ensuring these models can be deployed effectively even in resource-constrained environments.
-             Moreover, we are dedicated to the critical task of LLM alignment, both through theoretical analysis and empirical studies, to ensure that these models behave in ways that are consistent with intended goals and ethical standards.
-             Our research also includes data valuation methods to prioritize high-quality data in LLM training and investigates how LLMs can be utilized to evaluate and enhance the quality of data, creating a feedback loop that benefits both the models and the data they rely on.
-             Additionally, we work on improving the reasoning capabilities of LLMs to ensure they generate complex, contextually accurate responses.
+             We investigate how the quality, composition, diversity, and utility of data influence the capabilities and reliability of machine learning models. 
+             Our research develops principled frameworks for data valuation, data selection, data curation, and synthetic data generation. 
+             We study both task-agnostic and model-dependent approaches to quantifying data utility, efficient methods for estimating the influence of training data, and techniques for 
+             detecting out-of-distribution samples and anomalies. We also investigate the long-term dynamics of learning from recursively generated and curated data, with the goal of 
+             understanding and mitigating model collapse while preserving diversity and improving model performance.
           </font>
        </p>
        
        <br>
-       <li style="color:black;font-size:16px;"><b>Data valuation</b></li>
+       <li style="color:black;font-size:16px;"><b>Efficient Learning and Inference for Foundation Models</b></li>
        <br>
        <p>
           <font color="black">
-          Data is the main fuel of the modern world enabling AI and driving technological growth. 
-          The demand for data has grown substantially, and data products have become valuable assets to purchase and sale since it is extremely valuable for sectors to acquire high quality data to discover knowledge. 
-          As a valuable resource, it is important to establish a principled method to quantify the worth of the data and its value for the data seekers. 
-          This is addressed via data valuation which is the essential component for realization of a fair data trading platform for owners and seekers. 
+          We develop algorithms and mathematical frameworks to reduce the computational, memory, and communication costs associated with training, adapting, and deploying 
+          large-scale foundation models, particularly large language models (LLMs). Our research includes memory-efficient inference through key-value (KV) cache compression and retrieval, 
+          adaptive memory management, efficient fine-tuning through gradient and parameter compression, and model merging and compression. We exploit the structural, statistical, and 
+          semantic properties of model representations to improve resource efficiency while preserving predictive performance and reasoning capabilities. 
           </font>
        </p>
 
        <br>
-       <li style="color:black;font-size:16px;"><b>Federated learning/Privacy-preserving machine learning</b></li>
+       <li style="color:black;font-size:16px;"><b>Trustworthy and Safe AI</b></li>
        <br>
        <p>
           <font color="black">
-          Today a tremendous amount of data is being generated at different network layers that can be utilized to improve the intelligence of many applications. 
-          Privacy-preserving machine learning techniques, such as federated learning, have emerged to exploit the decentralized data while the data stays local to the owner’s device. 
-          Specifically, federated learning aims to fit a global model to the decentralized data available locally at the edge devices. 
-          The devices receive the global model from the server, update it using their local data, and share the local updates with the server. 
-          The server aggregates the local updates, where a common aggregation rule is averaging the local updates, and updates the global model. 
-          Besides its applicability, this algorithm imposes various challenges inclduing participaton incentivization, privacy concerns, heterogenous data distribution, model heterogeneity, communication overhead, etc. 
-             </font>
+          We investigate the fundamental challenges associated with the safety, alignment, robustness, and privacy of modern AI systems. Our research combines theoretical analysis 
+          and empirical investigations to understand how safety and alignment emerge, evolve, and potentially degrade during training, adaptation, and deployment. We develop methods 
+          for safety-preserving fine-tuning, calibrated refusal behavior, proactive risk assessment, and privacy-preserving information exchange. A particular emphasis is placed on 
+          maintaining safety and reliability without compromising model utility, especially in complex, long-horizon interactions and collaborative AI environments.
+          </font>
        </p>
 
        <br>
-       <li style="color:black;font-size:16px;"><b>Deep learning</b></li>
+       <li style="color:black;font-size:16px;"><b>Machine Unlearning</b></li>
        <br>
        <p>
           <font color="black">
-          The theory of deep learning involves a comprehensive study of the fundamental principles and mathematical foundations that underlie neural networks. 
-          This includes understanding the intricacies of network architectures, optimization algorithms, regularization techniques, generalization properties, and how these components contribute to the learning process within deep learning models. 
-          The goal is to elucidate the theoretical aspects to improve model interpretability, robustness, and overall performance, advancing the field and its applications.
+          We develop principled and computationally efficient methods that enable trained machine learning models to selectively forget information, knowledge, or behaviors without 
+          requiring full retraining. Our research investigates the mathematical foundations of unlearning, including optimization dynamics, the geometry of model updates, and the 
+          relationship between training objectives and model behavior. We design unlearning algorithms that balance forgetting effectiveness, knowledge retention, and 
+          computational efficiency, with the broader goal of enabling controllable and responsible model adaptation throughout the AI lifecycle.
+          </font>
+       </p>
+
+
+       <br>
+       <li style="color:black;font-size:16px;"><b>Agentic AI and Multi-Agent Systems</b></li>
+       <br>
+       <p>
+          <font color="black">
+          We investigate the foundations and development of intelligent agents capable of reasoning, planning, memory utilization, tool use, and collaborative decision-making. 
+          Our research focuses on efficient memory and skill representation, knowledge sharing and communication between agents, latent-space collaboration, and causal representation 
+          learning for coordinated decision-making. We also study how reasoning capabilities, safety risks, and privacy leakage evolve across sequential agent interactions. 
+          Our goal is to develop scalable, efficient, and trustworthy agentic AI systems capable of solving complex tasks through individual and collective intelligence.
+          </font>
+       </p>
+
+
+       <br>
+       <li style="color:black;font-size:16px;"><b>Federated and Collaborative Learning</b></li>
+       <br>
+       <p>
+          <font color="black">
+          We develop theoretical and algorithmic foundations for collaborative machine learning across decentralized and heterogeneous data sources. Our research addresses 
+          fundamental challenges in incentivizing participation, ensuring fairness, quantifying individual contributions, preserving privacy, and managing data and model heterogeneity. 
+          We also investigate communication-efficient distributed optimization, collaborative model merging, and decentralized data valuation. Our goal is to enable effective and 
+          equitable collaboration among learning entities while respecting their individual resource, privacy, and utility constraints.
           </font>
        </p>
     </ul>
